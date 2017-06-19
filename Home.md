@@ -14,7 +14,9 @@ Pseudonyms are generated for all subjects of the above defined classes. These 8-
 - a main code **C** made of 5 digits, unique across all subjects,
 - a check digit **D** made of a single digit, and obtained by applying the [Damm algorithm](https://en.wikipedia.org/wiki/Damm_algorithm) to the concatenation of **P and C**, to detect invalid codes.
 
-We make sure the [Damerau–Levenshtein distance](//en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between the concatenation of **C and D** is larger or equal to 2 for any two subjects, in order to mitigate the risk of manual input errors.
+We make sure the [Damerau–Levenshtein distance](//en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between the concatenation of **C and D** for any two subjects is at least 3, in order to mitigate the risk of manual input errors.
+
+[[images/21567894.png]]
 
 ## Pseudonym generation
 
