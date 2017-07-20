@@ -7,7 +7,7 @@ _Stratify_ subjects are associated to two recruitment centres, **LONDON** and **
 | **Patient** |    010001   |   090001    | _600 subjects / centre_ |
 | **Control** |    010000   |   090000    | _400 subjects / centre_ |
 
-Please note that LONDON control subjects should be recruited from the Imagen cohort, so we do not need to generate new specific pseudoyms for them. Just re-use existing PSC1 pseudonym codes. A limited set of 50 new such codes have nevertheless generated, just in case some LONDON control subjects are recruited outside the Imagen cohort.
+Please note that LONDON control subjects should be recruited from the Imagen cohort, so we do not need to generate new specific pseudoyms for them. Just re-use existing Imagen pseudonym codes. A limited set of 50 new such codes have nevertheless been generated, just in case some LONDON control subjects are recruited outside the Imagen cohort.
 
 ## Pseudonym structure
 
