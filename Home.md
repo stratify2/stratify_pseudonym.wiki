@@ -18,7 +18,7 @@ Pseudonyms are generated for all subjects of the above defined classes. These 12
 
 We make sure the [Damerau–Levenshtein distance](//en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between the concatenation of **C and D** for any two subjects is at least 3, in order to mitigate the risk of manual input errors.
 
-[[images/21567894.png]]
+[[images/010001567895.png]]
 
 ## Pseudonym generation
 
