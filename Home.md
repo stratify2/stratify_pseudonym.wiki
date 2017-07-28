@@ -65,3 +65,24 @@ stratify_generate_psc2.py | sort > stratify_psc2_2017-07-28.txt
 ```
 
 ## PSC1–PSC2 conversion table
+
+Create separate PSC1 and PSC2 files for each patient/control class, and shuffle PSC2 files so that the conversion table cannot be inferred:
+```
+grep -e '^0[19]0000' stratify_codes_2017-07-20.txt > controls_psc1.txt
+grep -e '^0[19]0001' stratify_codes_2017-07-20.txt > patients_psc1.txt
+
+grep -e '^0000' stratify_psc2_2017-07-28.txt | shuf > controls_psc2.txt
+grep -e '^0001' stratify_psc2_2017-07-28.txt | shuf > patients_psc2.txt
+```
+
+Create the Stratify conversion table using dummy `000000` DAWBA codes for now, copy this new Stratify table at the end of the existing Imagen conversion table, and finally delete temporary files:
+```
+paste -d '=' controls_psc1.txt controls_psc2.txt | sed 's/=/=000000=/' > controls.txt
+paste -d '=' patients_psc1.txt patients_psc2.txt | sed 's/=/=000000=/' > patients.txt
+
+rm controls_psc1.txt patients_psc1.txt controls_psc2.txt patients_psc2.txt
+
+cat controls.txt patients.txt | sort >> psc2psc.csv
+
+rm controls.txt patients.txt
+```
