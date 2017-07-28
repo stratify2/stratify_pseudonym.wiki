@@ -1,5 +1,3 @@
-# Project Stratify B
-
 _Stratify_ subjects are associated to two recruitment centres, **LONDON** and **SOUTHAMPTON**, and further divided into **patients** and **controls**.
 
 # PSC1 pseudonym code
