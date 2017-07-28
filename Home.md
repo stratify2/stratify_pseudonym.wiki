@@ -26,10 +26,10 @@ We make sure the [Damerau–Levenshtein distance](//en.wikipedia.org/wiki/Damera
 
 ### PSC1 generation
 
-We ran Python script [`stratify_generate_codes.py`](https://github.com/stratify2/stratify_pseudonym/blob/master/stratify_generate_codes.py) as follows:
+We ran Python script [`stratify_generate_psc1.py`](https://github.com/stratify2/stratify_pseudonym/blob/master/stratify_generate_psc1.py) as follows:
 
 ```shell
-stratify_generate_codes.py | sort > stratify_codes_2017-07-20.txt
+stratify_generate_psc1.py | sort > stratify_codes_2017-07-20.txt
 ```
 
 ## PSC2 pseudonym code
