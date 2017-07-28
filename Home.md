@@ -61,7 +61,7 @@ We make sure the [Damerau–Levenshtein distance](//en.wikipedia.org/wiki/Damera
 We ran Python script [`stratify_generate_psc2.py`](https://github.com/stratify2/stratify_pseudonym/blob/master/stratify_generate_pscc2.py) as follows:
 
 ```shell
-stratify_generate_psc2.py > stratify_psc2_2017-07-28.txt
+stratify_generate_psc2.py | sort > stratify_psc2_2017-07-28.txt
 ```
 
 ## PSC1–PSC2 conversion table
