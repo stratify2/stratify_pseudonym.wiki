@@ -1,4 +1,4 @@
-_Stratify_ subjects are associated to two recruitment centres, **LONDON** and **SOUTHAMPTON**, and further divided into **patients** and **controls**.
+_Stratify_ subjects are associated to 3 recruitment centres, **LONDON**, **SOUTHAMPTON** and **BERLIN**, and further divided into **patients** and **controls**.
 
 ## PSC1 pseudonym code
 
