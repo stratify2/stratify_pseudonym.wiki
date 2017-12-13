@@ -42,7 +42,7 @@ We associate a specific prefix to the PSC2 codes of patients and controls:
 
 |             | prefix |                 |
 | ----------- |--------|-----------------|
-| **Patient** |  0001  | _1200 subjects_ |
+| **Patient** |  0001  | _1350 subjects_ |
 | **Control** |  0000  | _450 subjects_  |
 
 This is consistent with Imagen:
