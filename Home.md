@@ -1,4 +1,4 @@
-_Stratify_ subjects are associated to 3 recruitment centres, **LONDON**, **SOUTHAMPTON** and **BERLIN**, and further divided into **patients** and **controls**.
+_Stratify_ subjects are associated to 4 recruitment centres, **LONDON**, **SOUTHAMPTON**, **BERLIN** and **AACHEN**, and further divided into **patients** and **controls**.
 
 ## PSC1 pseudonym code
 
@@ -8,10 +8,12 @@ Only acquisition centres can convert between identifying recruitment data and PS
 
 We associate a specific prefix to PSC1 codes of each of the resulting classes:
 
-|             |         LONDON          |       SOUTHAMPTON       | BERLIN                  | AACHEN                  |
-| ----------- |-------------------------|-------------------------|-------------------------|-------------------------|
-| **Patient** | 010001 (_500 subjects_) | 090001 (_600 subjects_) | 040001 (_250 subjects_) | 091001 (_100 subjects_) |
-| **Control** | 010000 (_50 subjects_)  | 090000 (_400 subjects_) |                         | 091000 (_0 subjects_)   |
+|             |       **Patient**       |       **Control**       |
+| ----------- |-------------------------|-------------------------|
+| LONDON      | 010001 (_500 subjects_) | 010000 (_50 subjects_)  |
+| SOUTHAMPTON | 090001 (_600 subjects_) | 090000 (_400 subjects_) |
+| BERLIN      | 040001 (_250 subjects_) |                         |
+| AACHEN      | 091001 (_100 subjects_) | 091000 (_0 subjects_)   |
 
 Please note that LONDON control subjects should be recruited from the Imagen cohort, so we do not need to generate new specific pseudoyms for them. Just re-use existing Imagen pseudonym codes. A limited set of 50 new such codes have nevertheless been generated, just in case some LONDON control subjects are recruited outside the Imagen cohort.
 
