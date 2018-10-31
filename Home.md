@@ -12,8 +12,36 @@ We associate a specific prefix to PSC1 codes of each of the resulting classes:
 | --------------- |-------------------------|-------------------------|
 | **LONDON**      | 010001 (_500 subjects_) | 010000 (_50 subjects_)  |
 | **SOUTHAMPTON** | 090001 (_600 subjects_) | 090000 (_400 subjects_) |
+|                 |       **1100**          |        **450**          |
+
+After discarding 100 LONDON patient codes and adding 250 BERLIN patient codes on 21/12/2017:
+
+|                 |         Patient         |         Control         |
+| --------------- |-------------------------|-------------------------|
+| **LONDON**      | 010001 (_400 subjects_) | 010000 (_50 subjects_)  |
+| **SOUTHAMPTON** | 090001 (_600 subjects_) | 090000 (_400 subjects_) |
+| **BERLIN**      | 040001 (_250 subjects_) |                         |
+|                 |       **1250**          |        **450**          |
+
+After adding 100 patients/subjects from AACHEN on 17/09/2018:
+
+|                 |         Patient         |         Control         |
+| --------------- |-------------------------|-------------------------|
+| **LONDON**      | 010001 (_400 subjects_) | 010000 (_50 subjects_)  |
+| **SOUTHAMPTON** | 090001 (_600 subjects_) | 090000 (_400 subjects_) |
 | **BERLIN**      | 040001 (_250 subjects_) |                         |
 | **AACHEN**      | 091001 (_40 subjects_)  | 091000 (_60 subjects_)  |
+|                 |       **1290**          |        **510**          |
+
+After discarding 1 LONDON patient code to deal with a patient who was mistakenly assigned a control code:
+
+|                 |         Patient         |         Control         |
+| --------------- |-------------------------|-------------------------|
+| **LONDON**      | 010001 (_399 subjects_) | 010000 (_50 subjects_)  |
+| **SOUTHAMPTON** | 090001 (_600 subjects_) | 090000 (_400 subjects_) |
+| **BERLIN**      | 040001 (_250 subjects_) |                         |
+| **AACHEN**      | 091001 (_40 subjects_)  | 091000 (_60 subjects_)  |
+|                 |       **1289**          |        **510**          |
 
 Please note that LONDON control subjects should be recruited from the Imagen cohort, so we do not need to generate new specific pseudoyms for them. Just re-use existing Imagen pseudonym codes. A limited set of 50 new such codes have nevertheless been generated, just in case some LONDON control subjects are recruited outside the Imagen cohort.
 
@@ -42,10 +70,10 @@ Only NeuroSpin, acting as a trusted third party, can convert between PSC1 and PS
 
 We associate a specific prefix to the PSC2 codes of patients and controls:
 
-|             | prefix |                 |
-| ----------- |--------|-----------------|
-| **Patient** |  0001  | _1390 subjects_ |
-| **Control** |  0000  | _510 subjects_  |
+|             | prefix |
+| ----------- |--------|
+| **Patient** |  0001  |
+| **Control** |  0000  |
 
 This is consistent with Imagen:
 * Imagen subjects already use `0000` as a PSC2 prefix.
