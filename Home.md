@@ -44,8 +44,8 @@ We associate a specific prefix to the PSC2 codes of patients and controls:
 
 |             | prefix |                 |
 | ----------- |--------|-----------------|
-| **Patient** |  0001  | _1350 subjects_ |
-| **Control** |  0000  | _450 subjects_  |
+| **Patient** |  0001  | _1390 subjects_ |
+| **Control** |  0000  | _510 subjects_  |
 
 This is consistent with Imagen:
 * Imagen subjects already use `0000` as a PSC2 prefix.
