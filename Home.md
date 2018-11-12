@@ -6,7 +6,7 @@ Only acquisition centres can convert between identifying recruitment data and PS
 
 ### PSC1 code structure
 
-We associate a specific prefix to PSC1 codes of each of the resulting classes:
+We associate a specific prefix **P** to PSC1 codes of each of the resulting classes:
 
 |                 |         Patient         |         Control         |
 | --------------- |-------------------------|-------------------------|
