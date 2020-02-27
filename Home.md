@@ -43,7 +43,7 @@ After discarding 1 LONDON patient code to deal with a patient who was mistakenly
 | **AACHEN**      | 091001 (_40 subjects_)  | 091000 (_60 subjects_)  |
 |                 |       **1389**          |        **510**          |
 
-After discarding 5 LONDON patient codes to deal with 5 patient who were mistakenly assigned control codes:
+After discarding 5 LONDON patient codes to deal with 5 patients who were mistakenly assigned control codes:
 
 |                 |         Patient         |         Control         |
 | --------------- |-------------------------|-------------------------|
