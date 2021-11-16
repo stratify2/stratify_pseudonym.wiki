@@ -53,6 +53,16 @@ After discarding 5 LONDON patient codes to deal with 5 patients who were mistake
 | **AACHEN**      | 091001 (_40 subjects_)  | 091000 (_60 subjects_)  |
 |                 |       **1384**          |        **510**          |
 
+After adding 200 new LONDON patient codes in 2021:
+
+|                 |         Patient         |         Control         |
+| --------------- |-------------------------|-------------------------|
+| **LONDON**      | 010001 (_494 subjects_)<br/>010002 (_62 subjects_)<br/>010003 (_53 subjects_)<br/>010004 (_20 subjects_)<br/>010005 (_65 subjects_) | 010000 (_50 subjects_)  |
+| **SOUTHAMPTON** | 090001 (_600 subjects_) | 090000 (_400 subjects_) |
+| **BERLIN**      | 040001 (_250 subjects_) |                         |
+| **AACHEN**      | 091001 (_40 subjects_)  | 091000 (_60 subjects_)  |
+|                 |       **1584**          |        **510**          |
+
 Please note that LONDON control subjects should be recruited from the Imagen cohort, so we do not need to generate new specific pseudoyms for them. Just re-use existing Imagen pseudonym codes. A limited set of 50 new such codes have nevertheless been generated, just in case some LONDON control subjects are recruited outside the Imagen cohort.
 
 Pseudonyms are generated for all subjects of the above defined classes. These 12-digit codes are a concatenation of:
