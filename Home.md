@@ -70,6 +70,12 @@ We ran Python script [`stratify_generate_psc1.py`](https://github.com/stratify2/
 
 ```shell
 stratify_generate_psc1.py | sort > stratify_codes_2017-07-20.txt
+
+stratify_generate_psc1_berlin.py | sort > stratify_codes_berlin_2017-12-13.txt
+
+stratify_generate_psc1_aachen.py | sort > stratify_psc2_aachen_2018-09-17.txt
+
+stratify_generate_psc1_london_2021.py | sort | head -200 > stratify_codes_2021-11-16.txt
 ```
 
 ## PSC2 pseudonym code
